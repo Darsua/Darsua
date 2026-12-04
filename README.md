@@ -17,7 +17,7 @@ I build resilient backend systems, distributed consensus protocols, and low-leve
 | **[OverridOS](https://github.com/Darsua/OverridOS)** | Custom 32-bit x86 Protected Mode operating system kernel with memory paging, interrupt handling (IDT/PIC), and an interactive shell. | `C` `x86 Assembly` `OS Internals` |
 | **[YoRHa-PascalCompiler](https://github.com/Darsua/YoRHa-PascalCompiler)** | Pascal-S language compiler featuring DFA/switch-based lexical analysis, symbol tables, and recursive descent parsing. | `C++` `Compilers` `Language Design` |
 | **[Sister-B2](https://github.com/Darsua/Sister-B2)** | Systems infrastructure suite featuring a bare-metal x86-64 assembly HTTP server, custom blockchain, and containerized Kubernetes deployments. | `x86 Assembly` `Kubernetes` `Docker` `Go` |
-| **[BNPB Disaster Platform](https://github.com/Darsua/AAT)** | Event-driven hazard aggregation platform in Go 1.22 harmonizing real-time seismic & volcanic telemetry, backed by PostgreSQL Transactional Outbox and Redpanda (Kafka) streaming. | `Go` `Redpanda (Kafka)` `PostgreSQL` `Docker` |
+| **[BNPB Disaster Platform](https://github.com/Darsua/AAT)** | Event-driven hazard aggregation platform in Go 1.22 harmonizing real-time seismic & volcanic telemetry, backed by PostgreSQL Transactional Outbox, Redpanda (Kafka) streaming, and a 3-node bare-metal k3s cluster with HPA autoscaling. | `Go` `Kubernetes (k3s)` `Redpanda (Kafka)` `PostgreSQL` |
 | **[live-captions](https://github.com/Darsua/live-captions)** | Real-time local GPU speech-to-text & Japanese furigana/dictionary overlay for Wayland/PipeWire, paired with an OAuth 2.0 MCP sidecar. | `Python` `Whisper` `PipeWire` `Wayland` `MCP` |
 
 ---
@@ -36,6 +36,6 @@ I build resilient backend systems, distributed consensus protocols, and low-leve
 ### Current Pursuits
 
 - **Undergraduate Degree:** B.S. in Computer Science at **Institut Teknologi Bandung** (graduating October 2027).
-- **Research / Thesis:** Sharding architectures, cross-shard access protocols, and distributed consensus mechanisms.
+- **Research / Thesis:** Sharding architectures, cross-shard access protocols, and distributed consensus mechanisms ([`iota-sharding-access-control`](https://github.com/Darsua/iota-sharding-access-control)).
 - **Language:** Studying Japanese toward **JLPT N3**.
 - **Contact:** [darrelyanuar@gmail.com](mailto:darrelyanuar@gmail.com) · [darsu.dev](https://darsu.dev)
