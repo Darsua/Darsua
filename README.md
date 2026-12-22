@@ -11,7 +11,7 @@ I build resilient backend systems, distributed consensus protocols, and producti
 
 | Project | Description | Core Stack |
 | :--- | :--- | :--- |
-| **[STEI witMe](https://stei.itb.ac.id/witme/)** | Production bilingual (`ID`/`EN`) grounded RAG assistant for STEI ITB admissions and academics with `pgvector` HNSW + FTS + `pg_trgm` hybrid search, reranking, streaming citations, Redis Lua cost/rate circuit-breakers, and UU PDP PII scrubbing. | `FastAPI` `pgvector` `Redis` `React 19` |
+| **[STEI witMe](https://stei.itb.ac.id/witme/)** | Live bilingual (`ID`/`EN`) admissions and academic RAG assistant for STEI ITB with hybrid vector/FTS/trigram search, reranking, verified inline citations, Redis Lua spend/rate circuit-breakers, and PII scrubbing. | `FastAPI` `pgvector` `Redis` `React 19` |
 | **[TrustWrite](https://github.com/Darsua/TrustWrite)** | Secure real-time writing platform featuring cryptographic HMAC-SHA256 payload chains, sub-second delta telemetry, and anti-tampering heuristics. | `Python (FastAPI)` `WebSockets` `Docker` `Pytest` |
 | **[sisters-noise](https://github.com/Darsua/sisters-noise)** | Raft distributed consensus protocol in Rust with leader election, log replication, dynamic cluster membership changes, and network partition chaos tests. | `Rust` `Distributed Systems` `Docker` |
 | **[ChatTCP](https://github.com/Darsua/ChatTCP)** | Reliable user-space transport protocol over raw UDP sockets with 3-way handshakes, custom binary headers, and Go-Back-N sliding windows. | `Python` `Socket Programming` `Networking` |
