@@ -5,7 +5,7 @@ Bandung / Jakarta, Indonesia
 
 ---
 
-I build backend systems, distributed infrastructure, and production AI/data platforms. Focused on systems programming, fault-tolerant architectures, hybrid retrieval pipelines, and understanding what happens underneath the abstraction layer.
+I build backend infrastructure, distributed systems, and applied AI systems. Focused on systems programming, fault-tolerant architectures, hybrid retrieval pipelines, and understanding what happens underneath the abstraction layer.
 
 ### Featured Projects
 
