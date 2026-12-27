@@ -5,21 +5,19 @@ Bandung / Jakarta, Indonesia
 
 ---
 
-I build resilient backend systems, distributed consensus protocols, and production AI/data platforms. Focused on systems programming, fault-tolerant architectures, hybrid retrieval pipelines, and understanding what happens underneath the abstraction layer.
+I build backend systems, distributed infrastructure, and production AI/data platforms. Focused on systems programming, fault-tolerant architectures, hybrid retrieval pipelines, and understanding what happens underneath the abstraction layer.
 
 ### Featured Projects
 
 | Project | Description | Core Stack |
 | :--- | :--- | :--- |
-| **[STEI witMe](https://stei.itb.ac.id/witme/)** | Live bilingual (`ID`/`EN`) admissions and academic RAG assistant for STEI ITB with hybrid vector/FTS/trigram search, reranking, verified inline citations, Redis Lua spend/rate circuit-breakers, and PII scrubbing. | `FastAPI` `pgvector` `Redis` `React 19` |
-| **[TrustWrite](https://github.com/Darsua/TrustWrite)** | Secure real-time writing platform featuring cryptographic HMAC-SHA256 payload chains, sub-second delta telemetry, and anti-tampering heuristics. | `Python (FastAPI)` `WebSockets` `Docker` `Pytest` |
-| **[sisters-noise](https://github.com/Darsua/sisters-noise)** | Raft distributed consensus protocol in Rust with leader election, log replication, dynamic cluster membership changes, and network partition chaos tests. | `Rust` `Distributed Systems` `Docker` |
-| **[ChatTCP](https://github.com/Darsua/ChatTCP)** | Reliable user-space transport protocol over raw UDP sockets with 3-way handshakes, custom binary headers, and Go-Back-N sliding windows. | `Python` `Socket Programming` `Networking` |
-| **[OverridOS](https://github.com/Darsua/OverridOS)** | Custom 32-bit x86 Protected Mode operating system kernel with memory paging, interrupt handling (IDT/PIC), and an interactive shell. | `C` `x86 Assembly` `OS Internals` |
-| **[YoRHa-PascalCompiler](https://github.com/Darsua/YoRHa-PascalCompiler)** | Pascal-S language compiler featuring DFA/switch-based lexical analysis, symbol tables, and recursive descent parsing. | `C++` `Compilers` `Language Design` |
-| **[Sister-B2](https://github.com/Darsua/Sister-B2)** | Systems infrastructure suite featuring a bare-metal x86-64 assembly HTTP server, custom blockchain, and containerized Kubernetes deployments. | `x86 Assembly` `Kubernetes` `Docker` `Go` |
-| **[BNPB Disaster Platform](https://github.com/Darsua/AAT)** | Event-driven hazard aggregation platform in Go 1.22 harmonizing real-time seismic & volcanic telemetry, backed by PostgreSQL Transactional Outbox, Redpanda (Kafka) streaming, and a 3-node bare-metal k3s cluster with HPA autoscaling. | `Go` `Kubernetes (k3s)` `Redpanda (Kafka)` `PostgreSQL` |
-| **[live-captions](https://github.com/Darsua/live-captions)** | Real-time local GPU speech-to-text & Japanese furigana/dictionary overlay for Wayland/PipeWire, paired with an OAuth 2.0 MCP sidecar. | `Python` `Whisper` `PipeWire` `Wayland` `MCP` |
+| **[STEI witMe](https://stei.itb.ac.id/witme/)** | Production bilingual (`ID`/`EN`) admissions and academic RAG assistant for STEI ITB with hybrid vector/FTS/trigram search, reranking, verified inline citations, Redis Lua spend/rate circuit-breakers, and PII scrubbing. | `FastAPI` `pgvector` `Redis` `React 19` |
+| **[Move Sub-Ledger Sharding](https://github.com/Darsua/iota-sharding-access-control)** | Application-level horizontal sub-ledger sharding and epoch-bound cryptographic state proof relay (`BLS12-381` + `Ed25519`) for Smart Campus IoT access control on IOTA Move. | `IOTA Move` `Python` `Docker` `BLS12-381` |
+| **[BNPB Disaster Platform](https://github.com/Darsua/AAT)** | Event-driven hazard aggregation platform in Go harmonizing real-time seismic, volcanic, coastal, and field-report streams with a PostgreSQL Transactional Outbox, Redpanda, and sharded `RF=2` storage. | `Go` `Redpanda (Kafka)` `PostgreSQL` `Kubernetes` |
+| **[live-captions](https://github.com/Darsua/live-captions)** | Real-time local GPU speech-to-text and Japanese furigana/dictionary overlay for GNOME Wayland and PipeWire, with workspace `.jsonl` sessions and an optional sync sidecar. | `Python` `Whisper` `PipeWire` `Libadwaita` |
+| **[b760h](https://github.com/Darsua/b760h)** | Alpine Linux `aarch64` provisioning pipeline for recycled MediaTek B760H TV boxes — headless SSH, `k3s`/Docker host setup, and native HDMI framebuffer terminal tooling. | `Shell` `Alpine Linux` `aarch64` |
+
+More coursework and experiments live in the repository list below and on **[darsu.dev](https://darsu.dev)**.
 
 ---
 
@@ -29,7 +27,7 @@ I build resilient backend systems, distributed consensus protocols, and producti
 - **Distributed Systems:** Event-Driven Architecture · Transactional Outbox · Kafka/Redpanda · Consensus Protocols · Concurrency
 - **Networking:** Socket Programming · TCP/IP · Routing Protocols (OSPF/BGP) · VLANs · DNS
 - **AI & Data:** RAG Pipelines · Hybrid Retrieval (RRF) · Reranking · `pgvector` · Embeddings · LLM Routing · LangGraph
-- **Infrastructure & DevOps:** Docker · Kubernetes · Nginx · Linux / Unix Systems · CI/CD (GitHub Actions, GitLab CI)
+- **Infrastructure & DevOps:** Docker · Kubernetes (`k3s`) · Nginx · Terraform · Ansible · Linux / Unix Systems · CI/CD (GitHub Actions, GitLab CI)
 - **Databases:** PostgreSQL (`pgvector`, TimescaleDB) · Redis · SQLite · Oracle (Data Guard)
 - **Frontend:** React · Next.js · Vue.js · Alpine.js
 
@@ -37,7 +35,7 @@ I build resilient backend systems, distributed consensus protocols, and producti
 
 ### Current Pursuits
 
-- **Undergraduate Degree:** B.S. in Computer Science at **Institut Teknologi Bandung** (graduating October 2027).
+- **Undergraduate Degree:** B.S. in Informatics at **Institut Teknologi Bandung** (graduating October 2027).
 - **Research / Thesis:** Sharding architectures, cross-shard access protocols, and distributed consensus mechanisms ([`iota-sharding-access-control`](https://github.com/Darsua/iota-sharding-access-control)).
-- **Language:** Studying Japanese toward **JLPT N3**.
+- **Language:** Japanese (Conversational).
 - **Contact:** [darrelyanuar@gmail.com](mailto:darrelyanuar@gmail.com) · [darsu.dev](https://darsu.dev)
